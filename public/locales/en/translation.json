@@ -25,12 +25,8 @@
     "introduction": {
       "greeting": "Hello! I am Abraham Licá,",
       "text1": "a Full Stack Web Developer",
-      "text2": "with over 1 year of experience as a",
+      "text2": "with over 3 years of experience as a",
       "text3": "freelancer.",
-      "text4": "I work with",
-      "text5": "Java (Spring Boot)",
-      "text6": "and",
-      "text7": "Javascript (Angular/React.js).",
       "text8": "With a keen eye on client needs, I am always ready to create",
       "text9": "efficient and innovative solutions",
       "text10": "that meet their expectations."
@@ -94,6 +90,10 @@
   },
 
   "projects": {
+    "Calltelar": {
+      "name": "Calltelar",
+      "description": "A web-based system developed under my responsibility for internal use at the Court of Justice of the State of Pará, aimed at managing and monitoring individuals deprived of liberty or linked to judicial proceedings. The solution centralizes, organizes, and controls strategic information, allowing for the monitoring of comparisons, movements within the prison system, and procedural evolution, ensuring greater operational efficiency, traceability, and support for decision-making within the judicial sphere."
+    },
     "InfoPulse": {
       "name": "InfoPulse",
       "description": "Web News System that allows users to create, read, update, and delete news articles (CRUD), manage categories, and access additional features."

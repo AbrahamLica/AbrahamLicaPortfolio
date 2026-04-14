@@ -238,7 +238,7 @@ export const Button = styled.button<ContainerProps>`
   }
 
   .button_top {
-    display: block;
+    display: flex;
     box-sizing: border-box;
     border: 3px solid var(--button_outline_color);
     border-radius: var(--button_radius);

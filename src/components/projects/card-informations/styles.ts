@@ -24,6 +24,7 @@ export const Title = styled.p`
 export const Description = styled.p`
   font-size: 1.4rem;
   margin-bottom: 15px;
+  line-height: 1.5;
 
   @media (max-width: 1230px) {
     font-size: 1.2rem;

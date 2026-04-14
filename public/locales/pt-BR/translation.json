@@ -25,7 +25,7 @@
     "introduction": {
       "greeting": "Olá! Sou Abraham Licá,",
       "text1": "desenvolvedor Web Full Stack",
-      "text2": "com mais de 1 ano de experiência como",
+      "text2": "com mais de 3 anos de experiência como",
       "text3": "freelancer.",
       "text4": "Trabalho com",
       "text5": "Java (Spring Boot)",
@@ -94,6 +94,10 @@
   },
 
   "projects": {
+    "Calltelar": {
+      "name": "Calltelar",
+      "description": "Sistema web desenvolvido sob minha responsabilidade para uso interno no Tribunal de Justiça do Estado do Pará, voltado à gestão e acompanhamento de pessoas privadas de liberdade ou vinculadas a processos judiciais. A solução centraliza, organiza e controla informações estratégicas, permitindo o monitoramento de comparecimentos, movimentações no sistema prisional e evolução processual, garantindo maior eficiência operacional, rastreabilidade e apoio à tomada de decisão no âmbito judicial."
+    },
     "InfoPulse": {
       "name": "InfoPulse",
       "description": "Sistema de Notícias Web que permite aos usuários criar, ler, atualizar e excluir artigos de notícias (CRUD), gerenciar categorias e acessar recursos adicionais."

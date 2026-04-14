@@ -32,6 +32,19 @@ import marvel3 from '../../assets/imgs/projetos/marvel-database/3.png';
 import movies1 from '../../assets/imgs/projetos/movies-library/1.png';
 import movies2 from '../../assets/imgs/projetos/movies-library/2.png';
 import movies3 from '../../assets/imgs/projetos/movies-library/3.png';
+import calltelar1 from '../../assets/imgs/projetos/calltelar/1.png';
+import calltelar2 from '../../assets/imgs/projetos/calltelar/2.png';
+import calltelar3 from '../../assets/imgs/projetos/calltelar/3.png';
+import calltelar4 from '../../assets/imgs/projetos/calltelar/4.png';
+import calltelar5 from '../../assets/imgs/projetos/calltelar/5.png';
+import calltelar6 from '../../assets/imgs/projetos/calltelar/6.png';
+import calltelar7 from '../../assets/imgs/projetos/calltelar/7.png';
+import calltelar8 from '../../assets/imgs/projetos/calltelar/8.png';
+import calltelar9 from '../../assets/imgs/projetos/calltelar/9.png';
+import calltelar10 from '../../assets/imgs/projetos/calltelar/10.png';
+
+
+
 import { useTranslation } from 'react-i18next';
 
 interface ComponentProps {
@@ -58,8 +71,16 @@ export const Projects: React.FC<ComponentProps> = ({ id }) => {
     react: 'https://img.shields.io/badge/React.js-gray?logo=react',
     styledcomponents: 'https://img.shields.io/badge/Styled&Components-gray?logo=styledcomponents',
   };
-
+  
   const Projects = [
+     {
+      name: t('projects.Calltelar.name'),
+      description: t('projects.Calltelar.description'),
+      images: [calltelar10, calltelar1, calltelar2, calltelar3, calltelar4, calltelar5, calltelar6, calltelar7, calltelar8, calltelar9],
+      // linkRepositoryBackend: 'https://github.com/AbrahamLica/InfoPulse_Backend',
+      // linkRepositoryFrontend: 'https://github.com/AbrahamLica/InfoPulse_frontend',
+      techs: [techs.java, techs.springboot, techs.jhipster, techs.liquibase, techs.postgresql, techs.javascript, techs.typescript, techs.angular, techs.primeng, techs.tailwind],
+    },
     {
       name: t('projects.InfoPulse.name'),
       description: t('projects.InfoPulse.description'),

@@ -76,6 +76,17 @@ export const Img = styled.img`
   object-fit: cover;
 `;
 
+export const IconLang = styled.img`
+  width: 50px;
+  transition: transform 0.2s ease-in-out;
+  margin: 0 10px;
+  cursor: pointer;
+
+  &:hover {
+    transform: scale(1.1);
+  }
+`;
+
 // export const Img = styled.img<ContainerProps>`
 //   width: 40rem;
 //   object-fit: cover;
