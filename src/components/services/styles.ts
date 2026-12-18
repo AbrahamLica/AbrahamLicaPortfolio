@@ -3,10 +3,12 @@ import { ContainerProps, TextProps } from '../../GlobalStyles';
 
 export const ContainerServices = styled.div<ContainerProps>`
   width: 100%;
+  max-width: 100%;
   display: flex;
   align-items: start;
   justify-content: space-between;
   flex-wrap: wrap;
+  box-sizing: border-box;
   /* background-color: red; */
 
   @media (max-width: 1000px) {

@@ -2,9 +2,12 @@ import { styled } from 'styled-components';
 
 export const MainContainer = styled.div`
   width: 90%;
+  max-width: 100%;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 2rem;
+  box-sizing: border-box;
 
   @media (max-width: 1270px) {
     flex-direction: column-reverse;
@@ -13,6 +16,8 @@ export const MainContainer = styled.div`
 
 export const IntroductionContainer = styled.div`
   width: 50%;
+  max-width: 100%;
+  min-width: 0;
   display: flex;
   flex-direction: column;
 
@@ -40,33 +45,22 @@ export const IntroductionContainer = styled.div`
 `;
 
 export const ImgContainer = styled.div`
-  width: 40rem;
-  height: 40rem;
+  width: min(28rem, 32vw);
+  height: min(28rem, 32vw);
+  max-width: 100%;
   border-radius: 50%;
   overflow: hidden;
-
-  @media (max-width: 2260px) {
-    width: 30rem;
-    height: 30rem;
-  }
-
-  @media (max-width: 1550px) {
-    width: 25rem;
-    height: 25rem;
-  }
-
-  @media (max-width: 1420px) {
-    width: 20rem;
-    height: 20rem;
-  }
+  flex-shrink: 0;
 
   @media (max-width: 1270px) {
     margin-bottom: 3rem;
+    width: min(20rem, 70vw);
+    height: min(20rem, 70vw);
   }
 
   @media (max-width: 375px) {
-    width: 15rem;
-    height: 15rem;
+    width: min(15rem, 70vw);
+    height: min(15rem, 70vw);
   }
 `;
 
@@ -74,6 +68,15 @@ export const Img = styled.img`
   width: 100%;
   height: 100%;
   object-fit: cover;
+`;
+
+export const ButtonGroup = styled.div`
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
 `;
 
 export const IconLang = styled.img`

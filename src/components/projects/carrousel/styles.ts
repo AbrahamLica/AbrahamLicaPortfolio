@@ -2,15 +2,19 @@ import { styled } from 'styled-components';
 
 export const MainContainer = styled.div`
   width: 50%;
+  max-width: 100%;
+  min-width: 0;
   padding: 30px;
   border-radius: 15px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  box-sizing: border-box;
 
   @media (max-width: 1000px) {
     width: 100%;
+    padding: 16px 0;
   }
 `;
 
@@ -18,7 +22,7 @@ export const Modal = styled.div`
   position: fixed;
   top: 0;
   left: 0;
-  width: 100vw;
+  width: 100%;
   height: 100vh;
   background: rgba(0, 0, 0, 0.8);
   display: flex;

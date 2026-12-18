@@ -4,8 +4,10 @@ export const ContainerRecomendation = styled.div`
   display: flex;
   flex-direction: column;
   margin-top: 30px;
-  width: 50%;
+  width: min(50%, 100%);
+  max-width: 100%;
   position: relative;
+  box-sizing: border-box;
 
   &:nth-child(odd) {
     align-self: flex-start;
@@ -13,7 +15,6 @@ export const ContainerRecomendation = styled.div`
 
   &:nth-child(even) {
     align-self: flex-end;
-    margin-right: 20px;
 
     &::before {
       content: '';
@@ -23,6 +24,15 @@ export const ContainerRecomendation = styled.div`
       background-color: black;
       /* top: 0%; */
       left: -15px;
+    }
+  }
+
+  @media (max-width: 800px) {
+    width: 100%;
+    align-self: stretch;
+
+    &:nth-child(even)::before {
+      display: none;
     }
   }
 `;

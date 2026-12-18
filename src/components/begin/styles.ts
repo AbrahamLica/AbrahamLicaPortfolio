@@ -23,12 +23,15 @@ const blinkCaret = keyframes`
 `;
 
 export const ContainerMain = styled.div`
-  margin-top: 15vh;
+  margin-top: max(11rem, 16vh);
   margin-bottom: 50px;
   width: 90%;
+  max-width: 100%;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 2rem;
+  box-sizing: border-box;
   /* background-color: red; */
 
   @media (max-width: 1270px) {
@@ -36,6 +39,7 @@ export const ContainerMain = styled.div`
     flex-direction: column-reverse;
     justify-content: center;
     align-items: center;
+    gap: 1.5rem;
   }
 `;
 
@@ -44,11 +48,16 @@ export const containerBegin = styled.div`
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  width: 100%;
-  margin-right: 2rem;
+  flex: 1 1 0;
+  min-width: 0;
+  width: auto;
+  max-width: 100%;
+  margin-right: 0;
 
   @media (max-width: 1270px) {
     margin: 0;
+    width: 100%;
+    flex: none;
   }
 `;
 
@@ -61,125 +70,59 @@ export const textoDigitando = styled.div`
   display: inline-block;
   animation: ${typing} 2s steps(50) forwards, ${blinkCaret} 0.3s step-end infinite;
   width: 100%;
+  max-width: 100%;
   padding-top: 3px;
+  box-sizing: border-box;
 
   & > span {
     font-weight: 500;
     font-family: 'Parisienne';
-    font-size: 7rem;
-    letter-spacing: 5px;
+    font-size: clamp(2.4rem, 5.4vw, 6.2rem);
+    letter-spacing: clamp(1px, 0.25vw, 4px);
     display: block;
+    max-width: 100%;
   }
 
   & > span:nth-child(2) {
     font-family: 'Roboto', sans-serif;
-    font-size: 2.2rem;
+    font-size: clamp(0.78rem, 1.45vw, 1.7rem);
     font-weight: 200;
     color: black;
-    letter-spacing: 10px;
+    letter-spacing: clamp(0.5px, 0.18vw, 3px);
     margin-top: 20px;
-  }
-
-  @media (max-width: 2560px) {
-    & > span {
-      font-size: 12rem;
-    }
-
-    & > span:nth-child(2) {
-      font-size: 5rem;
-    }
-  }
-
-  @media (max-width: 2260px) {
-    & > span {
-      font-size: 10rem;
-    }
-
-    & > span:nth-child(2) {
-      font-size: 4rem;
-    }
-  }
-
-  @media (max-width: 1870px) {
-    & > span {
-      font-size: 8rem;
-    }
-
-    & > span:nth-child(2) {
-      font-size: 3rem;
-    }
-  }
-
-  @media (max-width: 1550px) {
-    & > span {
-      font-size: 7rem;
-    }
-
-    & > span:nth-child(2) {
-      font-size: 2.5rem;
-    }
-  }
-
-  @media (max-width: 1420px) {
-    & > span {
-      font-size: 5rem;
-    }
-
-    & > span:nth-child(2) {
-      font-size: 2rem;
-    }
+    white-space: nowrap;
   }
 
   @media (max-width: 1270px) {
     margin-top: 2rem;
+
+    & > span {
+      font-size: clamp(2.6rem, 10vw, 5.5rem);
+    }
+
+    & > span:nth-child(2) {
+      font-size: clamp(0.85rem, 2.4vw, 1.5rem);
+    }
   }
 
   @media (max-width: 810px) {
     animation: none;
     border: none;
-
-    & > span {
-      font-size: 5rem;
-    }
+    white-space: normal;
 
     & > span:nth-child(2) {
-      font-size: 1.5rem;
-    }
-  }
-
-  @media (max-width: 750px) {
-    & > span {
-      font-size: 5rem;
-    }
-
-    & > span:nth-child(2) {
-      font-size: 1.5rem;
-    }
-  }
-
-  @media (max-width: 680px) {
-    & > span {
-      font-size: 3rem;
-    }
-
-    & > span:nth-child(2) {
-      font-size: 1rem;
-    }
-  }
-
-  @media (max-width: 620px) {
-    & > span:nth-child(2) {
-      letter-spacing: 3px;
+      white-space: normal;
     }
   }
 
   @media (max-width: 375px) {
     & > span {
-      font-size: 2.5rem;
+      font-size: 2.4rem;
     }
 
     & > span:nth-child(2) {
-      font-size: 0.9rem;
+      font-size: 0.85rem;
+      letter-spacing: 1px;
     }
   }
 `;
@@ -190,6 +133,10 @@ export const ContainerSocialMedias = styled.div<ContainerProps>`
   align-items: center;
   margin: 30px 0;
   width: 100%;
+  max-width: 100%;
+  flex-wrap: wrap;
+  gap: 12px;
+  box-sizing: border-box;
   /* background-color: red; */
 
   @media (max-width: 620px) {
@@ -238,28 +185,20 @@ export const ContainerSocialMedia = styled.div<ContainerProps>`
 `;
 
 export const Img = styled.img<ContainerProps>`
-  width: 40rem;
+  width: min(28rem, 32vw);
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 1;
   object-fit: cover;
   border-radius: 50%;
+  flex-shrink: 0;
 
-  @media (max-width: 2560px) {
-    width: 40rem;
-  }
-
-  @media (max-width: 2260px) {
-    width: 30rem;
-  }
-
-  @media (max-width: 1550px) {
-    width: 25rem;
-  }
-
-  @media (max-width: 1420px) {
-    width: 20rem;
+  @media (max-width: 1270px) {
+    width: min(20rem, 70vw);
   }
 
   @media (max-width: 375px) {
-    width: 15rem;
+    width: min(15rem, 70vw);
   }
 `;
 

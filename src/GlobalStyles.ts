@@ -106,6 +106,8 @@ export const Container = styled.div<ContainerProps>`
   background-size: ${(props) => props.backgroundSize};
   cursor: ${(props) => (props.cursorPointer ? 'pointer' : null)};
   overflow: hidden;
+  max-width: 100%;
+  box-sizing: border-box;
 `;
 
 export const Text = styled.p<TextProps>`
@@ -135,6 +137,9 @@ export const Title = styled.p<TextProps>`
   margin: ${(props) => props.margin};
   padding: ${(props) => props.padding};
   background-color: ${(props) => props.backgroundColor};
+
+  max-width: 100%;
+  overflow-wrap: anywhere;
 
   @media (max-width: 1270px) {
     text-align: center;

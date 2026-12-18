@@ -47,8 +47,9 @@ export const Line = styled.path`
 export const DropdownMenu = styled.div<DropdownMenuProps>`
   position: fixed;
   top: 6em;
-  right: 100px;
-  width: 22rem;
+  right: 16px;
+  width: min(22rem, calc(100% - 32px));
+  max-width: calc(100% - 32px);
   background-color: white;
   padding: 1.5rem;
   opacity: ${(props) => (props.isOpen ? '1' : '0')};
@@ -57,6 +58,7 @@ export const DropdownMenu = styled.div<DropdownMenuProps>`
   transition: opacity 300ms ease, visibility 300ms ease, transform 300ms ease;
   border: 1px solid black;
   border-radius: 15px;
+  box-sizing: border-box;
 
   @media (max-width: 870px) {
     display: flex;
@@ -67,7 +69,8 @@ export const DropdownMenu = styled.div<DropdownMenuProps>`
     top: 0;
     right: 0;
     height: 100vh;
-    width: calc(100vw - 20px);
+    width: 100%;
+    max-width: 100%;
     z-index: 9999;
     box-shadow: none;
     padding: 30px 15px;

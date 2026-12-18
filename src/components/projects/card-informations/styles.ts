@@ -3,8 +3,11 @@ import { ContainerProps } from '../../../GlobalStyles';
 
 export const MainContainer = styled.div`
   width: 50%;
+  max-width: 100%;
+  min-width: 0;
   display: flex;
   flex-direction: column;
+  box-sizing: border-box;
 
   @media (max-width: 1000px) {
     width: 100%;
@@ -56,6 +59,9 @@ export const ContainerTech = styled.div`
 export const ContainerButtons = styled.div`
   padding: 7px 0;
   width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
 
   @media (max-width: 1000px) {
     display: flex;

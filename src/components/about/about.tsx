@@ -35,24 +35,21 @@ export const About: React.FC<ComponentProps> = ({ id }) => {
           {t("about.introduction.text10")}
         </G.Text>
 
-        <G.Container>
-
-          
-          <G.Button margin="20px 20px" fontSize="1.3rem">
+        <C.ButtonGroup>
+          <G.Button margin="20px 10px" fontSize="1.3rem">
             <G.ButtonLink href={resumePT} download className="button_top">
               {t("about.button")}
               <C.IconLang src={brazil} />
             </G.ButtonLink>
           </G.Button>
 
-          <G.Button margin="20px 0" fontSize="1.3rem">
+          <G.Button margin="20px 10px" fontSize="1.3rem">
             <G.ButtonLink href={resumeEN} download className="button_top">
               {t("about.button")}
-                <C.IconLang src={eua} />
+              <C.IconLang src={eua} />
             </G.ButtonLink>
           </G.Button>
-          
-        </G.Container>
+        </C.ButtonGroup>
 
       </C.IntroductionContainer>
 

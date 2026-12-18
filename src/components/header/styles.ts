@@ -7,9 +7,11 @@ export const mainContainerHeader = styled.div`
   z-index: 1000;
   display: flex;
   width: 100%;
-  padding: 5px;
+  max-width: 100%;
+  padding: 5px 12px;
   min-height: 10vh;
   background-color: white;
+  box-sizing: border-box;
 `;
 
 export const container = styled.div`
@@ -17,7 +19,10 @@ export const container = styled.div`
   justify-content: space-between;
   align-items: center;
   width: 100%;
-  padding: 15px;
+  max-width: 100%;
+  padding: 15px 8px;
+  box-sizing: border-box;
+  gap: 12px;
 
   /* @media (max-width: 870px) {
     justify-content: center;
@@ -26,12 +31,15 @@ export const container = styled.div`
 
 export const ContainerRight = styled.div`
   display: flex;
-  width: 20%;
-  justify-content: space-between;
+  width: auto;
+  flex-shrink: 0;
+  justify-content: flex-end;
   align-items: center;
+  gap: 8px;
 
   @media (max-width: 870px) {
-    width: 100%;
+    width: auto;
+    margin-left: auto;
   }
 `;
 

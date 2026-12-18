@@ -6,7 +6,10 @@ export const ContainerFooter = styled.div`
   justify-content: space-between;
   align-items: end;
   width: 100%;
+  max-width: 100%;
   min-height: 10vh;
+  padding: 0 5%;
+  box-sizing: border-box;
 
   @media (max-width: 550px) {
     flex-direction: column;

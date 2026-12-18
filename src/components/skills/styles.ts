@@ -10,9 +10,12 @@ interface teste {
 
 export const ContainerBackground = styled.div<teste>`
   margin-top: 10px;
+  width: 100%;
+  max-width: 100%;
   background-color: black;
   background-image: ${(props) => props.backgroundImage};
   border-radius: 20px;
+  box-sizing: border-box;
 `;
 
 export const ContainerTechs = styled.div<ContainerTechsProps>`
