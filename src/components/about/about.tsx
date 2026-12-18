@@ -4,8 +4,6 @@ import eu from "../../assets/imgs/eu-2.png";
 import AOS from "aos";
 import "aos/dist/aos.css";
 import { useEffect } from "react";
-import { FaRegFile } from "react-icons/fa";
-import { IconContext } from "react-icons";
 import resumePT from "../../assets/curriculo_abraham.pdf";
 import resumeEN from "../../assets/curriculo_abraham_en.pdf";
 import { useTranslation } from "react-i18next";
@@ -17,7 +15,7 @@ interface ComponentProps {
 }
 
 export const About: React.FC<ComponentProps> = ({ id }) => {
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
 
   useEffect(() => {
     AOS.init({ duration: 1000 });

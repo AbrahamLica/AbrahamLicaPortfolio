@@ -12,12 +12,10 @@ import sass from '../../assets/icons/tech-icons/normal-icons/sass.png';
 import tailwind from '../../assets/icons/tech-icons/normal-icons/tailwind.png';
 import mysql from '../../assets/icons/tech-icons/normal-icons/mysql.png';
 import postgre from '../../assets/icons/tech-icons/normal-icons/postgre.png';
-import redux from '../../assets/icons/tech-icons/normal-icons/redux.png';
 import spring from '../../assets/icons/tech-icons/normal-icons/spring.png';
 import java from '../../assets/icons/tech-icons/normal-icons/java.png';
 import node from '../../assets/icons/tech-icons/normal-icons/node.png';
 import express from '../../assets/icons/tech-icons/normal-icons/express.png';
-import mongo from '../../assets/icons/tech-icons/normal-icons/mongodb.svg';
 import nest from '../../assets/icons/tech-icons/normal-icons/nestjs.png';
 import background from '../../assets/imgs/background-skills.png';
 import { useState, useEffect } from 'react';
@@ -52,25 +50,23 @@ export const Skills: React.FC<ComponentProps> = ({ id }) => {
 
       <C.ContainerBackground backgroundImage={`linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(${background})`} data-aos='fade-left'>
         <C.ContainerTechs onMouseMove={handleMouseMove} mouseX={mousePos.x} mouseY={mousePos.y}>
-          <C.IconTech src={html} title={t('skills.techs.html')} />
-          <C.IconTech src={css} title={t('skills.techs.css')} />
-          <C.IconTech src={javascript} title={t('skills.techs.javascript')} />
-          <C.IconTech src={typescript} title={t('skills.techs.typescript')} />
-          <C.IconTech src={react} title={t('skills.techs.react')} />
           <C.IconTech src={angular} title={t('skills.techs.angular')} />
-          <C.IconTech src={bootstrap} title={t('skills.techs.bootstrap')} />
-          <C.IconTech src={primeng} title={t('skills.techs.primeng')} />
-          <C.IconTech src={sass} title={t('skills.techs.sass')} />
-          <C.IconTech src={tailwind} title={t('skills.techs.tailwind')} />
-          <C.IconTech src={redux} title={t('skills.techs.redux')} />
+          <C.IconTech src={typescript} title={t('skills.techs.typescript')} />
           <C.IconTech src={java} title={t('skills.techs.java')} />
           <C.IconTech src={spring} title={t('skills.techs.spring')} />
-          <C.IconTech src={postgre} title={t('skills.techs.postgre')} />
-          <C.IconTech src={mysql} title={t('skills.techs.mysql')} />
           <C.IconTech src={node} title={t('skills.techs.node')} />
-          <C.IconTech src={express} title={t('skills.techs.express')} />
-          <C.IconTech src={mongo} title={t('skills.techs.mongo')} />
           <C.IconTech src={nest} title={t('skills.techs.nest')} />
+          <C.IconTech src={postgre} title={t('skills.techs.postgre')} />
+          <C.IconTech src={primeng} title={t('skills.techs.primeng')} />
+          <C.IconTech src={javascript} title={t('skills.techs.javascript')} />
+          <C.IconTech src={html} title={t('skills.techs.html')} />
+          <C.IconTech src={css} title={t('skills.techs.css')} />
+          <C.IconTech src={tailwind} title={t('skills.techs.tailwind')} />
+          <C.IconTech src={bootstrap} title={t('skills.techs.bootstrap')} />
+          <C.IconTech src={sass} title={t('skills.techs.sass')} />
+          <C.IconTech src={express} title={t('skills.techs.express')} />
+          <C.IconTech src={mysql} title={t('skills.techs.mysql')} />
+          <C.IconTech src={react} title={t('skills.techs.react')} />
         </C.ContainerTechs>
       </C.ContainerBackground>
     </G.Container>

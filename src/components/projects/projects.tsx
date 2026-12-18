@@ -70,6 +70,10 @@ export const Projects: React.FC<ComponentProps> = ({ id }) => {
     tailwind: 'https://img.shields.io/badge/TailwindCSS-gray?logo=tailwindcss',
     react: 'https://img.shields.io/badge/React.js-gray?logo=react',
     styledcomponents: 'https://img.shields.io/badge/Styled&Components-gray?logo=styledcomponents',
+    node: 'https://img.shields.io/badge/Node.js-gray?logo=nodedotjs',
+    nestjs: 'https://img.shields.io/badge/NestJS-gray?logo=nestjs',
+    prisma: 'https://img.shields.io/badge/Prisma-gray?logo=prisma',
+    aws: 'https://img.shields.io/badge/AWS-gray?logo=amazonwebservices',
   };
   
   const Projects = [
@@ -82,12 +86,10 @@ export const Projects: React.FC<ComponentProps> = ({ id }) => {
       techs: [techs.java, techs.springboot, techs.jhipster, techs.liquibase, techs.postgresql, techs.javascript, techs.typescript, techs.angular, techs.primeng, techs.tailwind],
     },
     {
-      name: t('projects.InfoPulse.name'),
-      description: t('projects.InfoPulse.description'),
-      images: [infopulse1, infopulse2, infopulse3, infopulse4, infopulse5, infopulse6, infopulse7, infopulse8, infopulse9],
-      linkRepositoryBackend: 'https://github.com/AbrahamLica/InfoPulse_Backend',
-      linkRepositoryFrontend: 'https://github.com/AbrahamLica/InfoPulse_frontend',
-      techs: [techs.java, techs.springboot, techs.jhipster, techs.liquibase, techs.postgresql, techs.javascript, techs.typescript, techs.angular, techs.primeng, techs.tailwind],
+      name: t('projects.SisRamos.name'),
+      description: t('projects.SisRamos.description'),
+      images: [sisramos1, sisramos2, sisramos3, sisramos4],
+      techs: [techs.angular, techs.typescript, techs.node, techs.nestjs, techs.prisma, techs.postgresql, techs.aws, techs.primeng],
     },
     {
       name: t('projects.SisCopar.name'),
@@ -96,9 +98,11 @@ export const Projects: React.FC<ComponentProps> = ({ id }) => {
       techs: [techs.java, techs.springboot, techs.jhipster, techs.liquibase, techs.postgresql, techs.javascript, techs.typescript, techs.angular, techs.primeng, techs.tailwind],
     },
     {
-      name: t('projects.SisRamos.name'),
-      description: t('projects.SisRamos.description'),
-      images: [sisramos1, sisramos2, sisramos3, sisramos4],
+      name: t('projects.InfoPulse.name'),
+      description: t('projects.InfoPulse.description'),
+      images: [infopulse1, infopulse2, infopulse3, infopulse4, infopulse5, infopulse6, infopulse7, infopulse8, infopulse9],
+      linkRepositoryBackend: 'https://github.com/AbrahamLica/InfoPulse_Backend',
+      linkRepositoryFrontend: 'https://github.com/AbrahamLica/InfoPulse_frontend',
       techs: [techs.java, techs.springboot, techs.jhipster, techs.liquibase, techs.postgresql, techs.javascript, techs.typescript, techs.angular, techs.primeng, techs.tailwind],
     },
     {
