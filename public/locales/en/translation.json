@@ -9,31 +9,28 @@
       "recommendations": "Recommendations"
     }
   },
-
   "begin": {
     "name": "Abraham Licá",
-    "role": "Full-stack Web Developer",
+    "role": "Full-Stack Developer • N2 Technical Support",
     "socialMedias": {
       "linkedin": "LinkedIn",
       "github": "GitHub",
       "whatsapp": "WhatsApp"
     }
   },
-
   "about": {
     "title": "About Me",
     "introduction": {
       "greeting": "Hello! I am Abraham Licá,",
-      "text1": "a Full Stack Web Developer",
-      "text2": "with over 3 years of experience as a",
-      "text3": "freelancer.",
-      "text8": "With a keen eye on client needs, I am always ready to create",
-      "text9": "efficient and innovative solutions",
-      "text10": "that meet their expectations."
+      "text1": "a full-stack developer (Angular | Java/Spring Boot | Node/NestJS) and N2 technical support analyst",
+      "text2": "based in Castanhal, Brazil, open to remote work worldwide. I am a developer of",
+      "text3": "CallTelar (TJPA), an award-winning platform in production since October 2025,",
+      "text8": "and the current sole developer and maintainer of SisRamos, a platform with 190+ screens. I work daily with AI-assisted development and OpenAI + n8n automation, delivering",
+      "text9": "production systems with measurable impact",
+      "text10": "for the Judiciary and for companies. Technologist degree in Systems Analysis and Development (UNAMA, 2023)."
     },
     "button": "Download resume"
   },
-
   "skills": {
     "title": "Technologies",
     "techs": {
@@ -58,53 +55,51 @@
       "nest": "NestJS"
     }
   },
-
   "services": {
-    "title": "Hireable Services",
+    "title": "What I Do",
     "list": {
       "landing": {
-        "title": "Website and Landing Page Development",
-        "description": "Creation of modern, responsive websites and landing pages focused on results to highlight your brand."
+        "title": "Full-Stack Development",
+        "description": "Complete web applications with Angular, Java/Spring Boot and Node/NestJS, from database to interface."
       },
       "erp": {
-        "title": "Custom ERP Solutions",
-        "description": "Development of tailored ERP systems to integrate sectors and optimize business processes."
+        "title": "Production Platforms and ERPs",
+        "description": "Continuous evolution of management systems with hundreds of screens and modules, such as SisRamos (190+ screens, 100+ back-end modules, AWS)."
       },
       "api": {
-        "title": "Powerful APIs and Third-Party Integration",
-        "description": "Creation and integration of APIs with Java (Spring Boot) to connect systems with performance and security, including integration with popular APIs like Stripe, PayPal, and social networks."
+        "title": "APIs and Integrations",
+        "description": "REST APIs, PostgreSQL/Prisma and system integrations with performance and security."
       },
       "seo": {
-        "title": "System Performance Optimization",
-        "description": "Analysis and improvements in web applications to ensure high performance, reducing loading time and increasing efficiency."
+        "title": "N2 Technical Support",
+        "description": "Support for critical TJPA court systems across multiple cities, with 500+ tickets resolved via GLPI."
       },
       "maintenance": {
-        "title": "Legacy System Maintenance",
-        "description": "Updating, bug fixing, and modernizing existing systems, maintaining their functionality and optimizing user experience."
+        "title": "AI Automation",
+        "description": "AI-assisted development (Cursor) with review and testing, plus OpenAI + n8n chatbots and automations in production."
       },
       "blog": {
-        "title": "Blog/Portal Development",
-        "description": "Creation of sites focused on publishing articles, news, or multimedia content, optimized for SEO and user experience."
+        "title": "System Maintenance and Evolution",
+        "description": "Fixing bottlenecks, building new modules and modernizing existing systems without interrupting operations."
       }
     }
   },
-
   "projects": {
     "Calltelar": {
-      "name": "Calltelar",
-      "description": "A web-based system developed under my responsibility for internal use at the Court of Justice of the State of Pará, aimed at managing and monitoring individuals deprived of liberty or linked to judicial proceedings. The solution centralizes, organizes, and controls strategic information, allowing for the monitoring of comparisons, movements within the prison system, and procedural evolution, ensuring greater operational efficiency, traceability, and support for decision-making within the judicial sphere."
+      "name": "CallTelar (TJPA)",
+      "description": "Platform in production since October 2025 for court-ordered check-ins with biometric identification, automated certificates and pretrial-detention review alerts. 560+ registered people, 430+ tracked cases, 2,000+ biometric check-in records and 104 pretrial detainees monitored. Project developer, winner of 2nd place nationally at the J.Ex Innovation Award 2026 and 1st place at the TJPA Pai d’Égua Innovation Award 2026."
     },
     "InfoPulse": {
       "name": "InfoPulse",
       "description": "Web News System that allows users to create, read, update, and delete news articles (CRUD), manage categories, and access additional features."
     },
     "SisCopar": {
-      "name": "SisCopar",
-      "description": "Internal ERP system made for a dental clinic."
+      "name": "Siscopar (COPAR)",
+      "description": "Complete ERP with 40+ screens covering production, budgeting, inventory, financial movements, invoices and digital signature, with an Angular front end and Java/Spring Boot back end. I developed a large part of the system between 2023 and 2024; development phase completed and system in operation."
     },
     "SisRamos": {
       "name": "SisRamos",
-      "description": "Internal ERP system developed for the environmental solutions company Ramos Engenharia."
+      "description": "Environmental management platform for Ramos Engenharia, with 190+ screens and 100+ back-end modules, used daily by 20+ users and hosted on AWS. I am its current sole developer and maintainer, delivering new fronts such as APT, Radar Vital dashboards, process management with templates, project center and field visits."
     },
     "BookFinder": {
       "name": "Book Finder",
@@ -129,7 +124,6 @@
     },
     "header": "Projects"
   },
-
   "recommendations": {
     "title": "Recommendations",
     "recommendation1": "Abraham stands out for his collaborative, proactive approach and responsibilities in the activities in which he is involved. These points certainly add value to any team. I recommend him in the certainty that he will deliver his best.",
@@ -140,10 +134,9 @@
     "recommendation6": "He is a unique professional, honest, and always willing to learn. He does not gossip, always seeks to resolve situations to contribute to the organizational climate. His drive and talent always impressed me.",
     "recommendation7": "A dedicated collaborator with high customer service skills and technical development, and a lot of integrity!"
   },
-
   "footer": {
     "logo": "Abraham Licá",
-    "description": "© 2025 Abraham Melquisedeque Pereira Licá. All rights reserved.",
+    "description": "© 2026 Abraham Melquisedeque Pereira Licá. All rights reserved.",
     "links": {
       "github": "GitHub",
       "linkedin": "LinkedIn",
